@@ -11,6 +11,8 @@ export class AppService {
     });
   }
 
+  
+
   async getUserById(id: string) {
     const user = await this.prisma.user.findUnique({
       where: { id },
